@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /catalogsearch/
+Disallow: */dir=*
+Disallow: */order=*
+Disallow: */p=*
+Disallow: */q=*
+Disallow: */area@!#@/
+Disallow: */area/
+
+Sitemap: https://seacatchindia.com/sitemap.xml
